@@ -39,6 +39,7 @@ services:
       KC_DB_PASSWORD: "${postgres_password}"
       KC_BOOTSTRAP_ADMIN_USERNAME: admin
       KC_BOOTSTRAP_ADMIN_PASSWORD: "${keycloak_admin_password}"
+      KC_HOSTNAME_BACKCHANNEL_DYNAMIC: "true"
     ports:
       - "8080:8080"
     depends_on:
